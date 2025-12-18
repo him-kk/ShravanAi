@@ -1,0 +1,46 @@
+# ShravanAI - Complete Dependencies (Windows Compatible)
+# Install: pip install -r requirements.txt
+
+# Flask & WebSocket
+Flask==3.0.0
+flask-socketio==5.3.5
+python-socketio==5.10.0
+eventlet==0.33.3
+
+# Core ML/AI
+torch==2.1.0
+torchaudio==2.1.0
+numpy==1.24.3
+scipy==1.11.4
+
+# Faster-Whisper (Optimized ASR) - Let it choose compatible ctranslate2
+faster-whisper>=0.10.0
+openai-whisper==20231117
+
+# Transformers (IndicTrans2, T5)
+transformers==4.36.0
+sentencepiece==0.1.99
+protobuf==4.25.1
+accelerate==0.25.0
+huggingface-hub==0.19.4
+
+# Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+sounddevice==0.4.6
+pyaudio==0.2.14
+
+# YouTube & Video
+yt-dlp>=2023.12.30
+ffmpeg-python==0.2.0
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+tqdm>=4.66.1
+colorama==0.4.6
+
+# Note: For Windows, FFmpeg must be installed separately
+# Download from: https://www.gyan.dev/ffmpeg/builds/
+# Extract and add to PATH
